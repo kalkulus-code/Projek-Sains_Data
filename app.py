@@ -11,7 +11,7 @@ import engine as lane_engine
 # --- 1. KONFIGURASI HALAMAN ---
 st.set_page_config(page_title="LajurVision K24", layout="wide")
 
-# --- 2. FUNGSI PREPROCESSING CITRA ---
+# --- 2. FUNGSI PREPROCESSING  ---
 def preprocess_image(image):
     """
     Mengolah citra: Grayscale -> Gaussian Blur -> Canny Edge Detection
